@@ -1,7 +1,7 @@
 <a href="https://shelomi.framer.media">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-phone.svg">
-  <img src="assets/header.svg" width="100%" alt="Shelomi Domingo, CS at Fordham, class of ’29. A crossword where the project names cross: Shipgate, Probe, Trace, dogear, Laro, Nak and Tusok.">
+  <img src="assets/header.svg" width="100%" alt="Jana Shelomi Domingo, CS at Fordham, class of ’29. A crossword where the project names cross: Shipgate, Probe, Trace, dogear, Laro, Nak and Tusok.">
 </picture>
 </a>
 
@@ -11,11 +11,11 @@
   <a href="mailto:janashelomi@gmail.com"><img src="assets/words/email.svg" alt="Email"></a>
 </p>
 
-## hey there, I'm Shelomi
+## hey there, I'm Jana Shelomi Domingo
 
 I grew up in Manila, spent my summers in Singapore, and now live in New York, where the sirens wake me like the end of the world.
 
-I like finding out where AI gets things wrong, then building tools that catch it. I also make games.
+I study computer science at Fordham University. I like finding out where AI gets things wrong, then building tools that catch it. I also make games.
 
 I'm interested in internships and research collaborations in AI evaluation, reliability and agent systems.
 
