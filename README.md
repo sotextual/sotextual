@@ -11,6 +11,32 @@ I grew up in Manila, spent my summers in Singapore, and now live in New York, wh
 
 I like finding out where AI gets things wrong, then building tools that catch it. I also make games.
 
+<a href="https://github.com/sotextual/nak-radio">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/radio-phone.svg">
+  <img src="assets/radio.svg" width="100%" alt="Code from Nak types itself out, then runs. The dial moves from morning to surprise, and the radio plays: Back home, it’s already tomorrow, and everyone I love is asleep.">
+</picture>
+</a>
+
+These lines run the dial on Nak, my story radio. Wait for it to stop.
+
+<details>
+<summary>Read the code</summary>
+
+```cpp
+// Smoothing: move 1/8 of the way to each new reading, which hides noise.
+if (station_ < 0) smooth_ = raw;
+else smooth_ += (raw - smooth_) / 8.0f;
+
+const float width = (kMaxRaw + 1) / float(stationCount);
+int target = int(smooth_ / width);
+if (target >= stationCount) target = stationCount - 1;
+```
+
+The rest is in [dial.h](https://github.com/sotextual/nak-radio/blob/main/story_radio/dial.h).
+
+</details>
+
 - **Working on:** [Nak](https://github.com/sotextual/nak-radio), a story radio for kids with a parent abroad, on an ESP32-S3
 - **Ask me about:** testing AI features, Tagalog, Muay Thai, or running a TEDx event without sponsors
 - **Fun fact:** I taught a beginner Muay Thai workshop at Fordham on a $171.45 grant
