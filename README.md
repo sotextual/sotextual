@@ -79,7 +79,7 @@ A Roblox game about running a street-food cart in Manila.
 
 ## also here
 
-- **Ask me about:** testing AI features, Tagalog, Muay Thai, or running a TEDx event without sponsors
+- **Ask me about:** testing AI features, Tagalog, Muay Thai, or running a TEDx event 
 - **Fun fact:** I taught a beginner Muay Thai workshop at Fordham on a $171.45 grant
 
 [LabelRoom](https://github.com/sotextual/labelroom) lets a team grade AI answers without seeing each other's scores. [Residency](https://github.com/sotextual/residency) is an experiment in freeing up storage by treating apps like a cache. [Palletizer](https://github.com/sotextual/palletizer-102) stacks boxes in a simulated robot cell. [House prices](https://github.com/sotextual/housing-price-prediction-ml) predicts sale prices in Ames, Iowa.
