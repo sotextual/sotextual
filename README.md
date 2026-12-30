@@ -55,7 +55,7 @@ Reads a chatbot's rules and looks for replies that break them. In its first live
 
 <a href="https://github.com/sotextual/trace"><img src="assets/words/trace.svg" alt="Trace"></a>
 
-Checks each action an AI agent takes against a policy before it runs. On 1,020 published conversations, it found 11 of 677 benchmark passes that had broken the store's policy. One rule predicted all 68 order changes the store refused, with zero false alarms on the other 1,501. In 100 crash and retry tests, no refund went out twice. It hasn't guarded a live agent yet; the conversation-level violation labels also need independent human review.
+A policy-verification and pre-execution gating prototype for AI agent tools. In offline replay of 1,020 held-out conversations, its deterministic order-status rule identified all 68 recorded status refusals and flagged none of 1,501 other change calls for status. AI-assisted review identified 11 candidate policy-violating benchmark passes out of 677; independent human validation is pending. In 100 controlled durability cases (including 40 actual subprocess terminations), each workflow persisted exactly one mock refund. [Methods and limitations](https://github.com/sotextual/trace/blob/main/research/REAL-TRACES-003.md).
 
 ## things to play with
 
