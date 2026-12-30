@@ -270,7 +270,7 @@ def radio(W, H, cols, size, lead, quote_size, quote_y):
     return svg(W, H, "Code from Nak types itself out, then runs. " + QUOTE, body, "".join(css))
 
 
-# name: outline in a 24 by 24 box, from Simple Icons (CC0). To add a tool, add its outline here.
+# name: outline in a 24 by 24 box. See icon-sources.md for attribution. Add tools in icons.json.
 ICONS = json.loads((Path(__file__).parent / "icons.json").read_text())
 
 # Each number is checked in the project it names.
@@ -323,7 +323,7 @@ if __name__ == "__main__":
     (OUT / "header-phone.svg").write_text(header(TALL, 8, 11, 80, (24, 84), 84, (24, 1150), 34, 590, top=200, bottom=230))
     (OUT / "radio.svg").write_text(radio(1280, 520, 8, 27, 41, 100, 340))
     (OUT / "radio-phone.svg").write_text(radio(640, 640, 4, 22, 50, 76, 362))
-    (OUT / "icons.svg").write_text(icons(8, 160, 140))
+    (OUT / "icons.svg").write_text(icons(7, 160, 140))
     (OUT / "icons-phone.svg").write_text(icons(4, 160, 140))
     (OUT / "proof.svg").write_text(proof(4, 320, 200))
     (OUT / "proof-phone.svg").write_text(proof(2, 320, 200))

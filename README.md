@@ -23,8 +23,10 @@ I'm interested in internships and research collaborations in AI evaluation, reli
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/icons-phone.svg">
-  <img src="assets/icons.svg" width="100%" alt="TypeScript, JavaScript, Python, C++, React, Next.js, Node.js, Tailwind, Cloudflare, Vercel, PostgreSQL, SQLite, Drizzle, Zod, Vitest, GitHub Actions, Git, Claude, Gemini, scikit-learn, ESP32, Arduino, Roblox Studio, Framer">
+  <img src="assets/icons.svg" width="100%" alt="TypeScript, JavaScript, Python, C++, Java, React, Next.js, Node.js, Tailwind, Cloudflare, Vercel, AWS, Google Cloud (GCP), Docker, PostgreSQL, SQLite, Drizzle, Zod, Vitest, GitHub Actions, Git, Claude, Gemini, scikit-learn, ESP32, Arduino, Roblox Studio, Framer">
 </picture>
+
+My C++ work includes embedded firmware for [Nak](https://github.com/sotextual/nak-radio), using ESP32 and Arduino for dial input and control logic.
 
 ## what I've done
 
