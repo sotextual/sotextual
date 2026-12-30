@@ -5,44 +5,37 @@
 </picture>
 </a>
 
+<p align="center">
+  <a href="https://shelomi.framer.media"><img src="assets/words/portfolio.svg" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/shelomidomingo"><img src="assets/words/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:janashelomi@gmail.com"><img src="assets/words/email.svg" alt="Email"></a>
+</p>
+
 ## hey there, I'm Shelomi
 
 I grew up in Manila, spent my summers in Singapore, and now live in New York, where the sirens wake me like the end of the world.
 
 I like finding out where AI gets things wrong, then building tools that catch it. I also make games.
 
-<a href="https://github.com/sotextual/nak-radio">
+I'm interested in internships and research collaborations in AI evaluation, reliability and agent systems.
+
+## what I build with
+
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/radio-phone.svg">
-  <img src="assets/radio.svg" width="100%" alt="Code from Nak types itself out, then runs. The dial moves from morning to surprise, and the radio plays: Back home, it’s already tomorrow, and everyone I love is asleep.">
+  <source media="(max-width: 600px)" srcset="assets/icons-phone.svg">
+  <img src="assets/icons.svg" width="100%" alt="TypeScript, JavaScript, Python, C++, React, Next.js, Node.js, Tailwind, Cloudflare, Vercel, PostgreSQL, SQLite, Drizzle, Zod, Vitest, GitHub Actions, Git, Claude, Gemini, scikit-learn, ESP32, Arduino, Roblox Studio, Framer">
 </picture>
-</a>
 
-These lines run the dial on Nak, my story radio. Wait for it to stop.
+## what I've done
 
-<details>
-<summary>Read the code</summary>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/proof-phone.svg">
+  <img src="assets/proof.svg" width="100%" alt="1,020 AI conversations tested with Trace. 0 of 147 book picks made up by dogear. 109 automated tests on Laro. 2,000+ people at the TEDx events I ran.">
+</picture>
 
-```cpp
-// Smoothing: move 1/8 of the way to each new reading, which hides noise.
-if (station_ < 0) smooth_ = raw;
-else smooth_ += (raw - smooth_) / 8.0f;
-
-const float width = (kMaxRaw + 1) / float(stationCount);
-int target = int(smooth_ / width);
-if (target >= stationCount) target = stationCount - 1;
-```
-
-The rest is in [dial.h](https://github.com/sotextual/nak-radio/blob/main/story_radio/dial.h).
-
-</details>
-
-- **Working on:** [Nak](https://github.com/sotextual/nak-radio), a story radio for kids with a parent abroad, on an ESP32-S3
-- **Ask me about:** testing AI features, Tagalog, Muay Thai, or running a TEDx event without sponsors
-- **Fun fact:** I taught a beginner Muay Thai workshop at Fordham on a $171.45 grant
-- **How to reach me:** [email](mailto:janashelomi@gmail.com), [LinkedIn](https://www.linkedin.com/in/shelomidomingo) or [my site](https://shelomi.framer.media)
-
-**I write** TypeScript, JavaScript, Python, SQL and C++. **I use** React, Node.js, Cloudflare Workers, PostgreSQL, SQLite, GitHub Actions, and the Claude and Gemini APIs.
+- **AI Fellow, Handshake** (summer 2026): wrote 100+ adversarial prompts and six reports on where AI models misread charts, diagrams and research
+- **Tech Fellow, Possible x Fordham Tech Accelerator** (fall 2026): built the backend for a map of NYC internships at employers that sponsor visas, on a team of four
+- **Founder, TEDxAyalaAvenueWomen** (2023 to 2025): ran six events in Manila with 30+ volunteers
 
 ## tools that check AI
 
@@ -72,12 +65,41 @@ A football career game that teaches Tagalog. [Play it](https://playlaro.jnd11.wo
 
 A radio that plays a parent's recorded messages to their child. The code compiles and passes 52 simulated checks. The real one is still being built.
 
+<a href="https://github.com/sotextual/nak-radio">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/radio-phone.svg">
+  <img src="assets/radio.svg" width="100%" alt="Code from Nak types itself out, then runs. The dial moves from morning to surprise, and the radio plays: Back home, it’s already tomorrow, and everyone I love is asleep.">
+</picture>
+</a>
+
+These lines run the dial on Nak, my story radio. Wait for it to stop.
+
+<details>
+<summary>Read the code</summary>
+
+```cpp
+// Smoothing: move 1/8 of the way to each new reading, which hides noise.
+if (station_ < 0) smooth_ = raw;
+else smooth_ += (raw - smooth_) / 8.0f;
+
+const float width = (kMaxRaw + 1) / float(stationCount);
+int target = int(smooth_ / width);
+if (target >= stationCount) target = stationCount - 1;
+```
+
+The rest is in [dial.h](https://github.com/sotextual/nak-radio/blob/main/story_radio/dial.h).
+
+</details>
+
 <a href="https://github.com/sotextual/tusok"><img src="assets/words/tusok.svg" alt="Tusok"></a>
 
 A Roblox game about running a street-food cart in Manila.
 
 ## also here
 
+- **Ask me about:** testing AI features, Tagalog, Muay Thai, or running a TEDx event without sponsors
+- **Fun fact:** I taught a beginner Muay Thai workshop at Fordham on a $171.45 grant
+
 [LabelRoom](https://github.com/sotextual/labelroom) lets a team grade AI answers without seeing each other's scores. [Residency](https://github.com/sotextual/residency) is an experiment in freeing up storage by treating apps like a cache. [Palletizer](https://github.com/sotextual/palletizer-102) stacks boxes in a simulated robot cell. [House prices](https://github.com/sotextual/housing-price-prediction-ml) predicts sale prices in Ames, Iowa.
 
- The [milestones](MILESTONES.md) list what was tested, how, and what still needs checking.
+The [milestones](MILESTONES.md) list what was tested, how, and what still needs checking.

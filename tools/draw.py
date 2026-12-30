@@ -3,6 +3,7 @@
 To add a project: add it to WORDS, then give it a place in WIDE and TALL where it
 crosses another word. The script stops if two words disagree about a square.
 """
+import json
 import random
 from pathlib import Path
 
@@ -269,6 +270,52 @@ def radio(W, H, cols, size, lead, quote_size, quote_y):
     return svg(W, H, "Code from Nak types itself out, then runs. " + QUOTE, body, "".join(css))
 
 
+# name: outline in a 24 by 24 box, from Simple Icons (CC0). To add a tool, add its outline here.
+ICONS = json.loads((Path(__file__).parent / "icons.json").read_text())
+
+# Each number is checked in the project it names.
+PROOF = [("1,020", "AI conversations tested with Trace"), ("0 of 147", "book picks made up by dogear"),
+         ("109", "automated tests on Laro"), ("2,000+", "people at the TEDx events I ran")]
+
+
+def icons(cols, cw, ch):
+    """The tools I use, one per square. They light up in turn, like the radio's dial."""
+    n, step = len(ICONS), .6
+    W, H = cols * cw, -(-n // cols) * ch
+    css = [f"@keyframes on{{0%,{100 / n - .01:.2f}%{{opacity:1}}{100 / n:.2f}%,100%{{opacity:0}}}}.on{{opacity:0}}"]
+    b, lit = [f'<path fill="{GREEN}" d="M0 0h{W}v{H}H0z"/>'], []
+    for i, (name, d) in enumerate(ICONS.items()):
+        x, y, k = i % cols * cw, i // cols * ch, 66 / 24
+        box = f"M{x} {y}h{cw}v{ch}h-{cw}z"
+        mark = (f'<path transform="translate({x + cw / 2 - 33:.1f} {y + ch * .14:.1f}) scale({k:.3f})" d="{d}"/>'
+                f'<path d="{text(name, x + (cw - width(name, 21)) / 2, y + ch * .83, 21)}"/>')
+        b.append(f'<path fill="none" stroke="{INK}" stroke-width="2" d="{box}"/>{mark}')
+        lit.append(f'<g class="on" id="i{i}"><path d="{box}"/><g fill="{GREEN}">{mark}</g></g>')
+        css.append(f"#i{i}{{animation-delay:{i * step:.1f}s}}")
+    css.append(f"@media(prefers-reduced-motion:no-preference){{.on{{animation:on {n * step:.1f}s infinite}}}}")
+    return svg(W, H, "Tools I use: " + ", ".join(ICONS), "".join(b + lit), "".join(css))
+
+
+def proof(cols, cw, ch):
+    W, H = cols * cw, len(PROOF) // cols * ch
+    b = [f'<path d="M0 0h{W}v{H}H0z"/>']
+    for i, (big, small) in enumerate(PROOF):
+        x, y = i % cols * cw, i // cols * ch
+        b.append(f'<path fill="none" stroke="{GREEN}" stroke-width="2" d="M{x} {y}h{cw}v{ch}h-{cw}z"/>'
+                 f'<path fill="{GREEN}" filter="url(#b)" d="{text(big, x + 22, y + 98, 88, .78, -.03)}"/>'
+                 f'<path fill="{GREEN}" d="{"".join(text(l, x + 24, y + 140 + 30 * j, 24) for j, l in enumerate(wrap(small, 24, cw - 40)))}"/>')
+    return svg(W, H, ". ".join(f"{a} {c}" for a, c in PROOF), "".join(b))
+
+
+def button(w, cell=36):
+    """A link, in the same squares as the project names but black."""
+    n = len(w)
+    b = f'<path d="M0 0h{n * cell}v{cell}H0z"/><path stroke="{GREEN}" stroke-width="1" d="{"".join(f"M{i * cell} 0v{cell}" for i in range(1, n))}"/>'
+    b += f'<path fill="{GREEN}" d="{"".join(letter(c, i * cell, 0, cell) for i, c in enumerate(w))}"/>'
+    # a green edge, so it still shows on GitHub's dark background
+    return svg(n * cell, cell, w, b + f'<path fill="none" stroke="{GREEN}" stroke-width="2" d="M1 1h{n * cell - 2}v{cell - 2}H1z"/>')
+
+
 if __name__ == "__main__":
     (OUT / "words").mkdir(parents=True, exist_ok=True)
     (OUT / "banners").mkdir(exist_ok=True)
@@ -276,6 +323,12 @@ if __name__ == "__main__":
     (OUT / "header-phone.svg").write_text(header(TALL, 8, 11, 80, (24, 84), 84, (24, 1150), 34, 590, top=200, bottom=230))
     (OUT / "radio.svg").write_text(radio(1280, 520, 8, 27, 41, 100, 340))
     (OUT / "radio-phone.svg").write_text(radio(640, 640, 4, 22, 50, 76, 362))
+    (OUT / "icons.svg").write_text(icons(8, 160, 140))
+    (OUT / "icons-phone.svg").write_text(icons(4, 160, 140))
+    (OUT / "proof.svg").write_text(proof(4, 320, 200))
+    (OUT / "proof-phone.svg").write_text(proof(2, 320, 200))
+    for w in ("portfolio", "linkedin", "email"):
+        (OUT / "words" / f"{w}.svg").write_text(button(w))
     for w, (_, repo) in WORDS.items():
         if repo:
             (OUT / "words" / f"{w}.svg").write_text(strip(w))
