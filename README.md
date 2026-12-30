@@ -71,32 +71,6 @@ A football career game that teaches Tagalog. [Play it](https://playlaro.jnd11.wo
 
 A radio that plays a parent's recorded messages to their child. The code compiles and passes 52 simulated checks. The real one is still being built.
 
-<a href="https://github.com/sotextual/nak-radio">
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/radio-phone.svg">
-  <img src="assets/radio.svg" width="100%" alt="Code from Nak types itself out, then runs. The dial moves from morning to surprise, and the radio plays: Back home, it’s already tomorrow, and everyone I love is asleep.">
-</picture>
-</a>
-
-These lines run the dial on Nak, my story radio. Wait for it to stop.
-
-<details>
-<summary>Read the code</summary>
-
-```cpp
-// Smoothing: move 1/8 of the way to each new reading, which hides noise.
-if (station_ < 0) smooth_ = raw;
-else smooth_ += (raw - smooth_) / 8.0f;
-
-const float width = (kMaxRaw + 1) / float(stationCount);
-int target = int(smooth_ / width);
-if (target >= stationCount) target = stationCount - 1;
-```
-
-The rest is in [dial.h](https://github.com/sotextual/nak-radio/blob/main/story_radio/dial.h).
-
-</details>
-
 <a href="https://github.com/sotextual/tusok"><img src="assets/words/tusok.svg" alt="Tusok"></a>
 
 A Roblox game about running a street-food cart in Manila.
