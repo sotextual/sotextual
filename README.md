@@ -1,32 +1,57 @@
-# Hi, I'm Shelomi Domingo
+<a href="https://shelomi.framer.media">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/header-phone.svg">
+  <img src="assets/header.svg" width="100%" alt="Shelomi Domingo, CS at Fordham, class of ’29. A crossword where the project names cross: Shipgate, Probe, Trace, dogear, Laro, Nak and Tusok.">
+</picture>
+</a>
 
-**Computer science at Fordham University, Class of 2029.**  
+## hey there, I'm Shelomi
 
-[Portfolio](https://shelomi.framer.media) · [Release and research milestones](MILESTONES.md)
+I grew up in Manila, spent my summers in Singapore, and now live in New York, where the sirens wake me like the end of the world.
 
-## Research engineering
+I like finding out where AI gets things wrong, then building tools that catch it. I also make games.
 
-| Project | Problem | What to explore |
-| --- | --- | --- |
-| [Shipgate](https://github.com/sotextual/shipgate) | How do we know an LLM update is an improvement? | Statistical release gates, repeated trials, judge calibration, CI-friendly reports. |
-| [Probe](https://github.com/sotextual/probe) | What failures does a fixed test suite miss? | Automated adversarial evaluation with planted bugs and a reproducible benchmark design. |
-| [Trace](https://github.com/sotextual/trace) | Can an agent execute consequential actions reliably? | Policy checks, durable execution, retry/reconciliation boundaries and synthetic crash experiments. |
-| [LabelRoom](https://github.com/sotextual/labelroom) | Can people and an AI judge agree on what a good answer is? | Blind labeling, disagreement review and agreement statistics. |
+- **Working on:** [Nak](https://github.com/sotextual/nak-radio), a story radio for kids with a parent abroad, on an ESP32-S3
+- **Ask me about:** testing AI features, Tagalog, Muay Thai, or running a TEDx event without sponsors
+- **Fun fact:** I taught a beginner Muay Thai workshop at Fordham on a $171.45 grant
+- **How to reach me:** [email](mailto:janashelomi@gmail.com), [LinkedIn](https://www.linkedin.com/in/shelomidomingo) or [my site](https://shelomi.framer.media)
 
+**I write** TypeScript, JavaScript, Python, SQL and C++. **I use** React, Node.js, Cloudflare Workers, PostgreSQL, SQLite, GitHub Actions, and the Claude and Gemini APIs.
 
-## Beyond the lab
+## tools that check AI
 
-- [Dogear](https://github.com/sotextual/dogear) — book recommendations grounded in live catalog results and a reader's own writing.
-- [Laro](https://github.com/sotextual/laro) — Tagalog practice through a soccer career simulator.
-- [Nak](https://github.com/sotextual/nak-radio) — an ESP32 story radio prototype for families living apart.
+<a href="https://github.com/sotextual/shipgate"><img src="assets/words/shipgate.svg" alt="Shipgate"></a>
 
-## Evidence
+Compares two versions of an AI feature and decides whether the new one can ship. It runs in CI, and its statistics use only Python's standard library. [Demo](https://sotextual.github.io/shipgate/)
 
-- Trace detected **180/180** unsafe scenarios in its controlled synthetic benchmark (the outcome-only baseline detected **60/180**). Its durable ledger also completed **100/100** synthetic crash/retry/concurrency cases with one mock refund each. These are not production-safety guarantees.
-- Shipgate's offline demo reports uncertainty and blocks a mock release whose apparent improvement does not justify deployment.
-- Probe's initial live experiment found **8/70** planted bugs versus **10/63** for the static baseline. The baseline won; that run was not recorded, and the follow-up remains open.
+<a href="https://github.com/sotextual/probe"><img src="assets/words/probe.svg" alt="Probe"></a>
 
-I use AI-assisted development as part of my workflow. I aim to document what is tested, what is inferred, and what still needs independent verification. See the [milestones](MILESTONES.md) for source links and limitations.
+Reads a chatbot's rules and looks for replies that break them. In its first live run a fixed list of attacks did better, finding 16% of planted bugs to Probe's 11%. I'm still working on why.
 
-I'm interested in research collaborations and internships in AI evaluation, reliability, and agent systems.  
-[Get to know my work](https://shelomi.framer.media).
+<a href="https://github.com/sotextual/trace"><img src="assets/words/trace.svg" alt="Trace"></a>
+
+Checks each action an AI agent takes against a policy before it runs. On 1,020 published conversations, one rule predicted all 68 order changes the store refused, with zero false alarms on the other 1,501. It hasn't guarded a live agent yet.
+
+## things to play with
+
+<a href="https://github.com/sotextual/dogear"><img src="assets/words/dogear.svg" alt="dogear"></a>
+
+Paste some writing and get three real books, with a reason for each. In a test on 50 samples, 0 of 147 picks were made up. [Try it](https://dogear-liard.vercel.app)
+
+<a href="https://github.com/sotextual/laro"><img src="assets/words/laro.svg" alt="Laro"></a>
+
+A football career game that teaches Tagalog. [Play it](https://playlaro.jnd11.workers.dev)
+
+<a href="https://github.com/sotextual/nak-radio"><img src="assets/words/nak.svg" alt="Nak"></a>
+
+A radio that plays a parent's recorded messages to their child. The code compiles and passes 52 simulated checks. The real one is still being built.
+
+<a href="https://github.com/sotextual/tusok"><img src="assets/words/tusok.svg" alt="Tusok"></a>
+
+A Roblox game about running a street-food cart in Manila.
+
+## also here
+
+[LabelRoom](https://github.com/sotextual/labelroom) lets a team grade AI answers without seeing each other's scores. [Residency](https://github.com/sotextual/residency) is an experiment in freeing up storage by treating apps like a cache. [Palletizer](https://github.com/sotextual/palletizer-102) stacks boxes in a simulated robot cell. [House prices](https://github.com/sotextual/housing-price-prediction-ml) predicts sale prices in Ames, Iowa.
+
+I use AI to help me build. The [milestones](MILESTONES.md) list what was tested, how, and what still needs checking.
