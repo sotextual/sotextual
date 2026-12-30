@@ -39,6 +39,8 @@ I'm interested in internships and research collaborations in AI evaluation, reli
 
 ## tools that check AI
 
+Three projects examine different parts of an AI system's reliability: [Probe](https://github.com/sotextual/probe) discovers chatbot policy failures, [Shipgate](https://github.com/sotextual/shipgate) tests model and prompt changes before release, and [Trace](https://github.com/sotextual/trace) verifies agent tool actions. Start with the [Shipgate demo](https://sotextual.github.io/shipgate/) or [Trace's held-out experiment](https://github.com/sotextual/trace/blob/main/research/REAL-TRACES-003.md).
+
 <a href="https://github.com/sotextual/shipgate"><img src="assets/words/shipgate.svg" alt="Shipgate"></a>
 
 Compares two versions of an AI feature and decides whether the new one can ship. It runs in CI, and its statistics use only Python's standard library. [Demo](https://sotextual.github.io/shipgate/)
@@ -49,7 +51,7 @@ Reads a chatbot's rules and looks for replies that break them. In its first live
 
 <a href="https://github.com/sotextual/trace"><img src="assets/words/trace.svg" alt="Trace"></a>
 
-Checks each action an AI agent takes against a policy before it runs. On 1,020 published conversations, one rule predicted all 68 order changes the store refused, with zero false alarms on the other 1,501. It hasn't guarded a live agent yet.
+Checks each action an AI agent takes against a policy before it runs. On 1,020 published conversations, one rule predicted all 68 order changes the store refused, with zero false alarms on the other 1,501. It hasn't guarded a live agent yet; the conversation-level violation labels also need independent human review.
 
 ## things to play with
 
