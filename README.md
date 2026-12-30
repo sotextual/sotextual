@@ -33,9 +33,13 @@ I'm interested in internships and research collaborations in AI evaluation, reli
   <img src="assets/proof.svg" width="100%" alt="1,020 AI conversations tested with Trace. 0 of 147 book picks made up by dogear. 109 automated tests on Laro. 2,000+ people at the TEDx events I ran.">
 </picture>
 
-- **AI Fellow, Handshake** (summer 2026): wrote 100+ adversarial prompts and six reports on where AI models misread charts, diagrams and research
-- **Tech Fellow, Possible x Fordham Tech Accelerator** (fall 2026): built the backend for a map of NYC internships at employers that sponsor visas, on a team of four
+- **AI Fellow, Handshake** (June to August 2026): ran six AI evaluation and red-teaming projects, and wrote 200+ adversarial prompts and six reports on where AI models fail at reasoning, charts and research, and using software
+- **Tech Fellow, Possible x Fordham Tech Accelerator** (October to November 2026): built the Python backend for a map of internships at employers that sponsor visas. Our team of four narrowed about 1,000 career fair employers to 486 verified sponsors
 - **Founder, TEDxAyalaAvenueWomen** (2023 to 2025): ran six events in Manila with 30+ volunteers
+
+## what I'm researching
+
+**The Unbearable Earnestness of AI** (manuscript in preparation): a paper proposing a testable way language models fail, where moral or psychological themes push out a story's cultural facts. In a pilot of 45 texts, a single cultural lens explained 37 of the model readings (82%).
 
 ## tools that check AI
 
@@ -43,7 +47,7 @@ Three projects examine different parts of an AI system's reliability: [Probe](ht
 
 <a href="https://github.com/sotextual/shipgate"><img src="assets/words/shipgate.svg" alt="Shipgate"></a>
 
-Compares two versions of an AI feature and decides whether the new one can ship. It runs in CI, and its statistics use only Python's standard library. [Demo](https://sotextual.github.io/shipgate/)
+Compares two versions of an AI feature and decides whether the new one can ship. It runs in CI with Claude or Gemini, its statistics use only Python's standard library, and it has 71 automated tests. [Demo](https://sotextual.github.io/shipgate/)
 
 <a href="https://github.com/sotextual/probe"><img src="assets/words/probe.svg" alt="Probe"></a>
 
@@ -51,7 +55,7 @@ Reads a chatbot's rules and looks for replies that break them. In its first live
 
 <a href="https://github.com/sotextual/trace"><img src="assets/words/trace.svg" alt="Trace"></a>
 
-Checks each action an AI agent takes against a policy before it runs. On 1,020 published conversations, one rule predicted all 68 order changes the store refused, with zero false alarms on the other 1,501. It hasn't guarded a live agent yet; the conversation-level violation labels also need independent human review.
+Checks each action an AI agent takes against a policy before it runs. On 1,020 published conversations, it found 11 of 677 benchmark passes that had broken the store's policy. One rule predicted all 68 order changes the store refused, with zero false alarms on the other 1,501. In 100 crash and retry tests, no refund went out twice. It hasn't guarded a live agent yet; the conversation-level violation labels also need independent human review.
 
 ## things to play with
 
