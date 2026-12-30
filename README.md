@@ -13,7 +13,7 @@
 
 ## hey there, I'm Jana Shelomi Domingo
 
-I grew up in Manila, spent my summers in Singapore, and now live in New York, where the sirens wake me like the end of the world. On weekends I stay at New Jersey, where the sirens are equally debilitating but at least there are Wonder delivery robots. Kidding. I cook Adobo Ground Beef at home.
+I grew up in Manila, spent my summers in Singapore, and now live in New York, where the sirens wake me like the end of the world. On weekends I stay in New Jersey, where the sirens are equally debilitating but boy oh boy, at least there are Wonder delivery robots. Kidding. I cook Adobo Ground Beef at home.
 
 I study computer science at Fordham University. I like finding out where AI gets things wrong, then building tools that catch it. I also make games.
 
