@@ -54,4 +54,4 @@ A Roblox game about running a street-food cart in Manila.
 
 [LabelRoom](https://github.com/sotextual/labelroom) lets a team grade AI answers without seeing each other's scores. [Residency](https://github.com/sotextual/residency) is an experiment in freeing up storage by treating apps like a cache. [Palletizer](https://github.com/sotextual/palletizer-102) stacks boxes in a simulated robot cell. [House prices](https://github.com/sotextual/housing-price-prediction-ml) predicts sale prices in Ames, Iowa.
 
-I use AI to help me build. The [milestones](MILESTONES.md) list what was tested, how, and what still needs checking.
+ The [milestones](MILESTONES.md) list what was tested, how, and what still needs checking.
