@@ -275,7 +275,7 @@ if __name__ == "__main__":
     (OUT / "header.svg").write_text(header(WIDE, 16, 8, 80, (34, 92), 84, (596, 536), 31, 660))
     (OUT / "header-phone.svg").write_text(header(TALL, 8, 11, 80, (24, 84), 84, (24, 1150), 34, 590, top=200, bottom=230))
     (OUT / "radio.svg").write_text(radio(1280, 520, 8, 27, 41, 100, 340))
-    (OUT / "radio-phone.svg").write_text(radio(640, 640, 4, 22, 50, 76, 380))
+    (OUT / "radio-phone.svg").write_text(radio(640, 640, 4, 22, 50, 76, 362))
     for w, (_, repo) in WORDS.items():
         if repo:
             (OUT / "words" / f"{w}.svg").write_text(strip(w))
