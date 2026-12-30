@@ -19,7 +19,7 @@ I study computer science at Fordham University. I like finding out where AI gets
 
 I'm interested in internships and research collaborations in AI evaluation, reliability and agent systems.
 
-## what I build with
+## building that
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/icons-phone.svg">
@@ -28,7 +28,7 @@ I'm interested in internships and research collaborations in AI evaluation, reli
 
 My C++ work includes embedded firmware for [Nak](https://github.com/sotextual/nak-radio), using ESP32 and Arduino for dial input and control logic.
 
-## what I've done
+## did that
 
 <picture>
   <source media="(max-width: 600px)" srcset="assets/proof-phone.svg">
@@ -39,11 +39,11 @@ My C++ work includes embedded firmware for [Nak](https://github.com/sotextual/na
 - **Tech Fellow, Possible x Fordham Tech Accelerator** (October to November 2026): built the Python backend for a map of internships at employers that sponsor visas. Our team of four narrowed about 1,000 career fair employers to 486 verified sponsors
 - **Founder, TEDxAyalaAvenueWomen** (2023 to 2025): ran six events in Manila with 30+ volunteers
 
-## what I'm researching
+## research
 
 **The Unbearable Earnestness of AI** (manuscript in preparation): a paper proposing a testable way language models fail, where moral or psychological themes push out a story's cultural facts. In a pilot of 45 texts, a single cultural lens explained 37 of the model readings (82%).
 
-## tools that check AI
+## checks
 
 Three projects examine different parts of an AI system's reliability: [Probe](https://github.com/sotextual/probe) discovers chatbot policy failures, [Shipgate](https://github.com/sotextual/shipgate) tests model and prompt changes before release, and [Trace](https://github.com/sotextual/trace) verifies agent tool actions. Start with the [Shipgate demo](https://sotextual.github.io/shipgate/) or [Trace's held-out experiment](https://github.com/sotextual/trace/blob/main/research/REAL-TRACES-003.md).
 
@@ -59,7 +59,7 @@ Reads a chatbot's rules and looks for replies that break them. In its first live
 
 A policy-verification and pre-execution gating prototype for AI agent tools. In offline replay of 1,020 held-out conversations, its deterministic order-status rule identified all 68 recorded status refusals and flagged none of 1,501 other change calls for status. AI-assisted review identified 11 candidate policy-violating benchmark passes out of 677; independent human validation is pending. In 100 controlled durability cases (including 40 actual subprocess terminations), each workflow persisted exactly one mock refund. [Methods and limitations](https://github.com/sotextual/trace/blob/main/research/REAL-TRACES-003.md).
 
-## things to play with
+## now playing 
 
 <a href="https://github.com/sotextual/dogear"><img src="assets/words/dogear.svg" alt="dogear"></a>
 
