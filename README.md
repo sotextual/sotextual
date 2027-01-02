@@ -1,7 +1,7 @@
 <a href="https://shelomi.framer.media">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/header-phone.svg">
-  <img src="assets/header.svg" width="100%" alt="Jana Shelomi Domingo, CS at Fordham, class of ’29. A crossword where the project names cross: Shipgate, Probe, Trace, dogear, Laro, Nak and Tusok.">
+  <img src="assets/header.svg" width="100%" alt="Portfolio of Jana Shelomi Domingo, CS at Fordham, class of ’29. A crossword where the project names cross: Shipgate, Probe, Trace, dogear, Laro, Nak and Tusok.">
 </picture>
 </a>
 
